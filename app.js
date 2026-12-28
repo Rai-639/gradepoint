@@ -15,7 +15,7 @@ function update(){
 function draw(){
   box.textContent='';
   data.forEach((s,i)=>{
-    const a=el('article');a.append(el('h2',{textContent:'Semester '+(i+1)}));
+    const a=el('article');a.append(el('h2',{textContent:'Semester '+(i+1)}));if(data.length>1)a.append(el('button',{textContent:'Remove semester',onclick:()=>{if(confirm('Remove Semester '+(i+1)+'?')){data.splice(i,1);draw()}}}));
     s.forEach((r,j)=>{
       const row=el('div',{className:'row'});
       const c=el('input',{value:r.c,placeholder:'Course code'});c.setAttribute('aria-label','Course code');
