@@ -5,7 +5,7 @@ const blank=()=>({c:'',u:'',g:''});
 if(!Array.isArray(data)||!data.length)data=[[blank(),blank(),blank()]];
 const cls=g=>g>=4.5?'First Class':g>=3.5?'Second Class Upper':g>=2.4?'Second Class Lower':g>=1.5?'Third Class':g>=1?'Pass':'Below Pass';
 function el(tag,props){return Object.assign(document.createElement(tag),props)}
-function totals(list){let u=0,p=0;for(const r of list){const n=Number(r.u);if(n>0&&r.g!==''){u+=n;p+=n*Number(r.g)}}return{u,p}}
+function totals(list){let u=0,p=0;for(const r of list){const n=Number(r.u);if(Number.isInteger(n)&&n>=1&&n<=12&&r.g!==''){u+=n;p+=n*Number(r.g)}}return{u,p}}
 function update(){
   let U=0,P=0;
   data.forEach((s,i)=>{const t=totals(s);U+=t.u;P+=t.p;document.getElementById('g'+i).textContent=t.u?`GPA: ${(t.p/t.u).toFixed(2)} (${t.u} units)`:'GPA: enter units and grades'});
