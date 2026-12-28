@@ -32,5 +32,5 @@ function draw(){
   update();
 }
 document.getElementById('add').onclick=()=>{data.push([blank()]);draw()};
-document.getElementById('reset').onclick=()=>{data=[[blank(),blank(),blank()]];draw()};
+document.getElementById('reset').onclick=()=>{if(!confirm('Clear all entries?'))return;data=[[blank(),blank(),blank()]];draw()};
 draw();
