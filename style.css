@@ -16,3 +16,12 @@ button{cursor:pointer;font-weight:600}.row{display:grid;grid-template-columns:2f
 .out{font-size:1.4rem;font-weight:600;border-left:4px solid var(--red);padding-left:12px}
 input:invalid{border:2px solid red}
 .row select{padding:8px 2px}
+nav{gap:8px}
+nav a.b{flex:0 0 100%;font-size:1.6rem;font-weight:800}
+nav a:not(.b){padding:4px 12px;border:1px solid var(--line);border-radius:20px}
+nav a[aria-current]{background:var(--red);border-color:var(--red);color:#fff}
+article{border-radius:12px;margin-bottom:16px}
+input,select,button{border-radius:8px}
+#add{background:var(--red);color:#fff}
+.out{position:sticky;top:0;z-index:1;background:var(--card);padding:12px}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--red)}
