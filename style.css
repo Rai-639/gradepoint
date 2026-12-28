@@ -14,3 +14,4 @@ a{color:var(--red)}footer{padding-top:30px;padding-bottom:30px;font-size:.9rem}
 input,select,button{font:inherit;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
 button{cursor:pointer;font-weight:600}.row{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:6px;margin:6px 0}.row>*{min-width:0;width:100%}
 .out{font-size:1.4rem;font-weight:600;border-left:4px solid var(--red);padding-left:12px}
+input:invalid{border:2px solid red}
