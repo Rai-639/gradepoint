@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,700;1,800&display=swap');:root{--bg:#eef0f2;--ink:#14213d;--red:#1d4ed8;--card:#fff;--line:#c9ced6;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#10182b;--ink:#eef0f2;--red:#ff3b82f6;--card:#19243d;--line:#34415e;color-scheme:dark}}
+@media(prefers-color-scheme:dark){:root{--bg:#10182b;--ink:#eef0f2;--red:#3b82f6;--card:#19243d;--line:#34415e;color-scheme:dark}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Barlow',Arial,sans-serif}
 .w{max-width:960px;margin:auto;padding:0 20px}
 nav{display:flex;flex-wrap:wrap;gap:18px;padding-top:16px;padding-bottom:14px;border-bottom:4px solid var(--red)}
